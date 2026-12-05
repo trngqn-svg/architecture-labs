@@ -1,0 +1,20 @@
+2026-01-15 09:00:01 INFO [app] Starting order-service v1.0.0
+2026-01-15 09:00:01 INFO [config] Loaded config from .env
+2026-01-15 09:00:02 INFO [db] Connecting to postgres at localhost:5432
+2026-01-15 09:00:04 WARN [db] Connection attempt 1 failed, retrying in 2s
+2026-01-15 09:00:06 WARN [db] Connection attempt 2 failed, retrying in 2s
+2026-01-15 09:00:08 ERROR [db] Could not connect to localhost:5432 - connection refused
+2026-01-15 09:00:08 INFO [db] Falling back to in-memory store
+2026-01-15 09:00:09 INFO [kafka] Connecting to broker localhost:9092
+2026-01-15 09:00:11 ERROR [kafka] Broker localhost:9092 not available
+2026-01-15 09:00:11 WARN [kafka] Events will be buffered until broker is available
+2026-01-15 09:00:12 INFO [http] Trying to listen on port 8080
+2026-01-15 09:00:12 ERROR [http] listen EADDRINUSE: address already in use :::8080
+2026-01-15 09:00:13 INFO [http] Retrying on port 8081
+2026-01-15 09:00:13 INFO [http] Server listening on port 8081
+2026-01-15 09:00:15 INFO [http] GET /health 200 3ms
+2026-01-15 09:00:17 INFO [http] GET /orders 200 15ms
+2026-01-15 09:00:18 WARN [http] GET /orders/999 404 4ms
+2026-01-15 09:00:20 INFO [http] POST /orders 201 22ms
+2026-01-15 09:00:22 ERROR [http] POST /orders 500 31ms - kafka unavailable
+2026-01-15 09:00:25 INFO [http] GET /health 200 2ms
